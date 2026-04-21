@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Itim&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Courgette&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Concert+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+        .navbar {
+            background: #fefbf3;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            border-bottom: 2px solid #4A2F23;
+        }
+
+        .navbar .logo {
+            font-family: 'Courgette', cursive;
+            font-size: 22px;
+            margin-right: auto;
+        }
+
+        .navbar a {
+            color: #4A2F23;
+            text-decoration: none;
+            font-size: 18px;
+            margin-left: 20px;
+            font-family: 'Itim', cursive;
+        }
+
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+
+        .navbar a.logout-button {
+            background: #4A2F23;
+            color: #fff;
+            padding: 8px 14px;
+            border-radius: 8px;
+        }
+
+.recipe-details{
+    padding: 10px;
+    font-family: 'itim';
+}
+
+.recipe-details p,h3,h2{
+    margin: 10px 0px;
+}
+
+p{
+    font-size: 20px;
+   
+}
+
+strong,h2,h3{
+    color: #4A2F23;
+}
+
+.recipe-details img{
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    margin: 30px 20px;
+}

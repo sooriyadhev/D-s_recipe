@@ -1,0 +1,147 @@
+  @import url('https://fonts.googleapis.com/css2?family=Courgette&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Concert+One&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Itim&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Julee&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --blue: rgb(255, 255, 255);
+}
+
+
+        .navbar {
+            background: #fefbf3;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            border-bottom: 2px solid #4A2F23;
+        }
+
+        .navbar .logo {
+            font-family: 'Courgette', cursive;
+            font-size: 22px;
+            margin-right: auto;
+        }
+
+        .navbar a {
+            color: #4A2F23;
+            text-decoration: none;
+            font-size: 18px;
+            margin-left: 20px;
+            font-family: 'Itim', cursive;
+        }
+
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+
+        .navbar a.logout-button {
+            background: #4A2F23;
+            color: #fff;
+            padding: 8px 14px;
+            border-radius: 8px;
+        }
+
+.card,
+.content {
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+
+.card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.content {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card h4 {
+    margin: 10px 0px;
+    font-size: 20px;
+    font-family: 'Itim';
+    word-spacing: 5px;
+    color: #4A2F23;
+}
+.card a {
+    display: inline-block;
+    font-size: 15px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    background-color:#4A2F23;
+    font-family: 'Itim';
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.card a:hover {
+    text-shadow: 0px 0px 10px rgb(58, 35, 19);
+}
+
+.content img {
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    margin-top: 30px;
+    width: 150px;
+    height: auto;
+}
+
+.card {
+    width: 280px;
+    height: 280px;
+    background-color:#fefbf3;
+    margin: 10px 40px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 20px rgba(74, 29, 16, 0.218);
+}
+.filter-bar{
+    margin-top:40px;     /* because navbar fixed */   
+    margin-right: 30px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.filter-bar select{
+    padding:8px 12px;
+    border:none;
+    background:#FFF5E1;       /* same beige tone */
+    color:#170f0b;
+    font-family:'Itim';
+    font-size:16px;
+    border-radius:6px;
+    outline:none;
+    cursor:pointer;
+}
+
+.filter-bar button{
+    padding:8px 15px;
+    margin-left:8px;
+    border:none;
+    background:#4A2F23;        /* cocoa brown */
+    color:#FFF5E1;
+    font-family:'Itim';
+    font-size:16px;
+    border-radius:6px;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+p.no-data{
+    font-family: 'Itim';
+    color: #4A2F23;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.filter-bar button:hover{
+    box-shadow:0 0 10px rgba(0,0,0,0.4);
+    transform:scale(1.05);
+}

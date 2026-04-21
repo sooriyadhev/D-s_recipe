@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Courgette&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Concert+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Itim&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Julee&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+        .navbar {
+            background: #fefbf3;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            border-bottom: 2px solid #4A2F23;
+        }
+
+        .navbar .logo {
+            font-family: 'Courgette', cursive;
+            font-size: 22px;
+            margin-right: auto;
+        }
+
+        .navbar a {
+            color: #4A2F23;
+            text-decoration: none;
+            font-size: 18px;
+            margin-left: 20px;
+            font-family: 'Itim', cursive;
+        }
+
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+
+        .navbar a.logout-button {
+            background: #4A2F23;
+            color: #fff;
+            padding: 8px 14px;
+            border-radius: 8px;
+        }
+
+.head {
+  margin-top: 20px;
+  font-family: 'Itim';
+  text-align: center;
+}
+
+.switcher{
+  margin: 20px 0px;
+  text-align: center;
+}
+
+.switcher button{
+  font-family: 'Concert One';
+  font-size: 16px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background: #9d754e;
+  color: white;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.switcher button:hover{
+    background: #8a623a;
+    box-shadow: 0 0 10px rgba(138,98,58,0.6);
+}
+
+/* MAIN FIX — THE WRAPPER */
+.upload-wrapper {
+  width: 60%;
+  margin: auto;
+}
+
+/* Input styling */
+select, textarea, input[type="file"],input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  border: 2px solid rgba(0,0,0,0.15);
+  font-family: 'Itim';
+  font-size: 16px;
+  outline: none;
+  background: #fefbf3;
+  margin-top: 15px;
+}
+
+select:focus, textarea:focus {
+  border-color: #a67c52;
+  box-shadow: 0 0 10px rgba(166,124,82,0.4);
+}
+
+textarea {
+  resize: none;
+  height: 200px;
+}
+
+/* Upload button */
+.upload-wrapper button {
+  width: 180px;
+  padding: 10px;
+  font-family: 'Concert One';
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  background: #a67c52;
+  color: white;
+  cursor: pointer;
+  margin: 15px 0px;
+}
+
+.upload-card button:hover {
+  box-shadow: 0 0 15px rgba(166,124,82,0.6);
+  background: #8a623a;
+}
+
+:root {
+  --blue: rgb(166,124,82);
+}

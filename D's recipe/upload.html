@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="upload.css">
+    <link rel="icon" type="image/png" href="images/app icon.png">
+    <title>D's Recipe</title>
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="logo">D's recipe</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="recipe.php">Recipe</a>
+            <a href="drinks.html">Drinks</a>
+            <a href="upload.html">Upload yours</a>
+            <a href="logout.php" class="logout-button">Logout</a>
+        </nav>
+    </div>
+    <div class="head">
+        <h2>UPLOAD YOUR RECIPE</h2>
+    </div>
+    <div class="switcher">
+        <button class="tab-btn active" onclick="showForm('food')">Food</button>
+        <button class="tab-btn" onclick="showForm('drinks')">Drinks</button>
+    </div>
+
+    <div class="forms-container">
+        <div class="upload-wrapper">
+            <!-- FOOD FORM -->
+            <form id="foodform" action="upload-food.php" method="post" enctype="multipart/form-data">
+                <input type="text" name="recipe_name" placeholder="Recipe Name">
+                <input class="img" type="file" name="image"> <br><br>
+
+                <select name="food_type">
+                    <option value="">Veg / Non-Veg</option>
+                    <option value="veg">Veg</option>
+                    <option value="nonveg">Non-Veg</option>
+                </select><br><br>
+
+                <textarea cols="30" rows="8" name="ingredients" placeholder="ingredients"></textarea><br><br>
+
+                <textarea cols="30" rows="8" name="steps" placeholder="steps"></textarea><br><br>
+
+                <button type="submit" name="submit">Upload Food</button>
+            </form>
+
+
+            <!-- DRINK FORM -->
+            <form id="drinkform" action="upload-drink.php" method="post" enctype="multipart/form-data">
+                <input type="text" name="recipe_name" placeholder="Recipe Name">
+                <input class="img" type="file" name="image"> <br><br>
+
+                <select name="drink_type">
+                    <option value="">Drink Type</option>
+                    <option value="coffee">Coffee / Tea</option>
+                    <option value="juice">Fresh Juice</option>
+                    <option value="shake">Milkshake</option>
+                </select><br><br>
+
+                <textarea cols="30" rows="8" name="ingredients" placeholder="ingredients"></textarea><br><br>
+
+                <textarea cols="30" rows="8" name="steps" placeholder="steps"></textarea><br><br>
+
+                <button type="submit" name="submit">Upload Drink</button>
+            </form>
+
+        </div>
+    </div>
+
+    <script>
+        function showForm(type) {
+            document.getElementById("foodform").style.display = (type === "food") ? "block" : "none";
+            document.getElementById("drinkform").style.display = (type === "drinks") ? "block" : "none";
+
+            document.querySelectorAll(".tab-btn").forEach(btn => btn.classList.remove("active"));
+            if (type === "food") document.querySelectorAll(".tab-btn")[0].classList.add("active");
+            else document.querySelectorAll(".tab-btn")[1].classList.add("active");
+        }
+        showForm('food')
+    </script>
+
+</body>
+
+</html>
